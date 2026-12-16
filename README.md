@@ -6,6 +6,8 @@
 
 A sleek, responsive desktop auto clicker powered by **Python**, **pywebview**, and **pynput** — built for steady click timing, custom combo hotkeys, clean exit behavior, and custom `.ico` branding.
 
+[![Go to Releases](https://img.shields.io/badge/Download-Go_to_Releases-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nextiletext/ACS/releases)
+
 ![Python](https://img.shields.io/badge/Python-3.9%2B-38bdf8?style=for-the-badge&logo=python&logoColor=white)
 ![pywebview](https://img.shields.io/badge/GUI-pywebview-2563eb?style=for-the-badge)
 ![pynput](https://img.shields.io/badge/Input-pynput-10b981?style=for-the-badge)
@@ -40,3 +42,10 @@ A sleek, responsive desktop auto clicker powered by **Python**, **pywebview**, a
 
 * **Input Permissions:** Some OS security or accessibility settings may require permission for global keyboard listeners or simulated clicks.
 * **Icon Cache:** If Windows File Explorer shows a previous icon after rebuilding, refresh the folder or rename the `.exe`.
+
+<div align="center">
+
+### Ready to grab the latest build?
+**[🚀 Go to Releases →](https://github.com/nextiletext/ACS/releases)**
+
+</div>
